@@ -1,0 +1,28 @@
+{
+  "name": "tugas-bebas",
+  "version": "1.0.0",
+  "description": "website sederhana",
+  "keywords": [
+    "ujung",
+    "gading"
+  ],
+  "homepage": "https://github.com/siray842/11-mei-2026#readme",
+  "bugs": {
+    "url": "https://github.com/siray842/11-mei-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siray842/11-mei-2026.git"
+  },
+  "license": "ISC",
+  "author": "raif",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "install": "^0.13.0"
+  }
+}
